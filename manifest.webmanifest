@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Тренажёр по спец. психологии",
+  "short_name": "Спец. психология",
+  "description": "Дословное заучивание: 29 логических карточек, игровые задания, повторяющиеся обороты и устный экзамен.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "background_color": "#f6faf8",
+  "theme_color": "#f6faf8",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
